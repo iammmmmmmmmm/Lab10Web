@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Framework Modular PHP</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #173f75;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            min-height: 400px;
+        }
+
+        main {
+            flex: 1;
+            padding: 25px;
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>Framework Modular PHP</h2>
+    <p>Praktikum PHP OOP</p>
+</header>
+
+<div class="container">
+    
+<aside style="
+    width: 220px;
+    background-color: #e9eef5;
+    padding: 20px;
+    border-radius: 8px;
+">
+
+    <h3>Menu Navigasi</h3>
+
+    <ul style="
+        list-style: none;
+        padding: 0;
+    ">
+
+        <li style="margin-bottom: 15px;">
+            <a href="http://localhost/lab10_php_oop/artikel/index">
+    Data Artikel
+</a>
+            
+        </li>
+
+        <li style="margin-bottom: 15px;">
+           <a href="http://localhost/lab10_php_oop/artikel/tambah">
+    Tambah Artikel
+</a>
+        </li>
+
+    </ul>
+
+</aside>
+
+    <main>
+
+
+
+<h2>Tambah Artikel</h2>
+
+
+<form method="POST">
+    <p>
+        <label>Judul Artikel</label><br>
+        <input type="text" name="judul" required="">
+    </p>
+
+    <p>
+        <label>Isi Artikel</label><br>
+        <textarea name="isi" rows="6" required=""></textarea>
+    </p>
+
+    <button type="submit">Simpan Artikel</button>
+    <a href="http://localhost/lab10_php_oop/index.php/artikel/index">Kembali</a>
+</form>
+
+    </main>
+</div>
+
+<footer style="
+    background-color: #173f75;
+    color: white;
+    text-align: center;
+    padding: 15px;
+">
+    <p>© 2026 Framework Modular PHP - Praktikum 10</p>
+</footer>
+
+
+
+</body></html>
