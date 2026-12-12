@@ -24,11 +24,13 @@ class Database
         $this->conn->set_charset("utf8mb4");
     }
 
+    // Menjalankan query
     public function query($sql)
     {
         return $this->conn->query($sql);
     }
 
+    // Menampilkan semua pengguna
     public function getAllUsers()
     {
         $result = $this->conn->query(
@@ -38,6 +40,7 @@ class Database
         return $result->fetch_all(MYSQLI_ASSOC);
     }
 
+    // Menambahkan pengguna
     public function insertUser($nama, $email)
     {
         $stmt = $this->conn->prepare(
@@ -49,6 +52,7 @@ class Database
         return $stmt->execute();
     }
 
+    // Menghapus pengguna
     public function deleteUser($id)
     {
         $stmt = $this->conn->prepare(
@@ -59,7 +63,6 @@ class Database
 
         return $stmt->execute();
     }
-
 
     // Menampilkan semua artikel
     public function getAllArticles()
@@ -120,6 +123,36 @@ class Database
         return $stmt->execute();
     }
 
+    // Mencari pengguna berdasarkan email
+    public function findUserByEmail($email)
+    {
+        $sql = "SELECT id, nama, email, password_hash, role
+                FROM users
+                WHERE email = ?
+                LIMIT 1";
+
+        $stmt = $this->conn->prepare($sql);
+        $stmt->bind_param("s", $email);
+        $stmt->execute();
+
+        return $stmt->get_result()->fetch_assoc();
+    }
+
+    // Mendaftarkan pengguna baru
+    public function registerUser($nama, $email, $pass, $role = 'user')
+    {
+        $hash = password_hash($pass, PASSWORD_DEFAULT);
+
+        $sql = "INSERT INTO users (nama, email, password_hash, role)
+                VALUES (?, ?, ?, ?)";
+
+        $stmt = $this->conn->prepare($sql);
+        $stmt->bind_param("ssss", $nama, $email, $hash, $role);
+
+        return $stmt->execute();
+    }
+
+    // Menutup koneksi database
     public function close()
     {
         $this->conn->close();

@@ -1,5 +1,6 @@
 
 <?php
+Auth::requireLogin();
 $db = new Database();
 
 $pesan = "";
