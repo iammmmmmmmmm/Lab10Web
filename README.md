@@ -63,3 +63,44 @@ Pengujian dilakukan pada fitur:
 
 ## Kesimpulan
 Praktikum ini membantu memahami penerapan konsep OOP, pengelolaan database menggunakan PHP, serta pembuatan aplikasi web dengan struktur modular dan sistem routing.
+## Dokumentasi Screenshot
+
+### 1. Struktur Folder
+![Struktur Folder](screenshots/struktur-folder.png)
+
+### 2. Data Artikel
+![Data Artikel](screenshots/data-artikel.png)
+
+### 3. Tambah Artikel
+![Tambah Artikel](screenshots/tambah-artikel.png)
+
+### 4. Edit Artikel
+![Edit Artikel](screenshots/edit-artikel.png)
+
+### 5. Hapus Artikel
+![Hapus Artikel](screenshots/hapus-artikel.png)
+## Praktikum 12 - Integrasi API dan Web Dinamis
+
+### Tujuan
+Mempelajari integrasi REST API dengan PHP dan JavaScript Fetch API untuk menampilkan serta menambahkan data artikel secara dinamis.
+
+### Fitur yang Dibuat
+1. Menampilkan data artikel melalui REST API menggunakan metode GET.
+2. Mengambil data API menggunakan JavaScript Fetch.
+3. Menambahkan artikel menggunakan metode POST.
+4. Menggunakan format JSON untuk pertukaran data.
+5. Membatasi penambahan artikel agar pengguna harus login terlebih dahulu.
+
+### File yang Ditambahkan
+- `api/artikel.php`
+- `assets/js/artikel-api.js`
+- `module/artikel/api-demo.php`
+
+### Pengujian
+- GET API berhasil menampilkan data artikel.
+- Fetch berhasil mengambil data artikel.
+- POST berhasil menambahkan artikel baru.
+- Pengguna yang belum login tidak dapat menambahkan artikel.
+
+### Dokumentasi Screenshot
+Screenshot hasil praktikum dapat dilihat pada folder `ss`.
