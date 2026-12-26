@@ -104,3 +104,73 @@ Mempelajari integrasi REST API dengan PHP dan JavaScript Fetch API untuk menampi
 
 ### Dokumentasi Screenshot
 Screenshot hasil praktikum dapat dilihat pada folder `ss`.
+---
+
+## Praktikum 13 - Testing, Debugging, Evaluasi Performa dan Usability
+
+### Tujuan
+Melakukan pengujian aplikasi web, menemukan dan memperbaiki kesalahan, mengevaluasi performa, serta mengembangkan fitur pencarian artikel secara dinamis.
+
+### Fitur dan Pengembangan
+1. Membuat API pencarian artikel menggunakan PHP.
+2. Menggunakan prepared statement untuk pencarian database.
+3. Menggunakan Fetch API untuk mengambil data artikel.
+4. Menambahkan fitur pencarian artikel secara dinamis.
+5. Menambahkan pagination untuk membatasi jumlah artikel yang ditampilkan.
+6. Menggunakan JavaScript untuk menampilkan hasil pencarian tanpa memuat ulang halaman.
+
+### File yang Ditambahkan
+- `api/artikel-list.php`
+- `assets/js/artikel-list.js`
+
+### Pengujian
+Pengujian API dilakukan melalui browser dengan hasil respons JSON yang menunjukkan:
+- Status permintaan berhasil (`success: true`).
+- Data artikel berhasil diambil dari database.
+- Informasi pagination berhasil ditampilkan.
+
+Pengujian lanjutan meliputi pencarian artikel, pagination, autentikasi, hak akses, CRUD, performa, dan usability.
+
+### Dokumentasi Screenshot
+Screenshot hasil pengujian Praktikum 13 akan disimpan pada folder `ss`.
+
+### Kesimpulan
+Praktikum ini membantu memahami proses pengujian aplikasi web, debugging, evaluasi performa, serta penerapan pencarian data secara dinamis menggunakan PHP, MySQL, dan JavaScript Fetch API.
+---
+
+## Praktikum 13 - Testing, Debugging, Evaluasi Performa dan Usability
+
+### Tujuan
+Melakukan pengujian fungsional, debugging, evaluasi performa, dan pengembangan fitur pencarian artikel menggunakan AJAX dan pagination.
+
+### Pengembangan Fitur
+1. Menambahkan API pencarian artikel.
+2. Menggunakan prepared statement untuk query database.
+3. Menggunakan Fetch API untuk mengambil data artikel.
+4. Menambahkan pencarian artikel secara dinamis.
+5. Menambahkan pagination dengan LIMIT dan OFFSET.
+6. Menggunakan debounce untuk mengatur jeda pencarian.
+7. Mempertahankan navigasi Edit dan Hapus pada daftar artikel.
+
+### File yang Ditambahkan atau Diubah
+- `api/artikel-list.php`
+- `assets/js/artikel-list.js`
+- `class/Database.php`
+- `module/artikel/index.php`
+
+### Pengujian
+Pengujian meliputi:
+- Pengujian autentikasi dan hak akses.
+- Pengujian CRUD artikel.
+- Pengujian API GET dan POST.
+- Pengujian pencarian artikel.
+- Pengujian pagination.
+- Pengujian pencarian tanpa hasil.
+- Pengujian akses aplikasi melalui perangkat HP pada jaringan lokal.
+- Pengujian kembali navigasi Edit dan Hapus.
+
+### Dokumentasi Screenshot
+Bukti pengujian disimpan pada folder `ss`.
+
+### Kesimpulan
+Praktikum ini menerapkan pengujian aplikasi web, debugging, serta optimasi pengambilan data artikel menggunakan AJAX dan pagination agar data dapat ditampilkan secara bertahap.

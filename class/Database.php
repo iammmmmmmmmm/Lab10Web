@@ -152,11 +152,17 @@ class Database
         return $stmt->execute();
     }
 
-    // Menutup koneksi database
-    public function close()
-    {
-        $this->conn->close();
-    }
+    // Mengambil koneksi database
+public function getConnection()
+{
+    return $this->conn;
+}
+
+// Menutup koneksi database
+public function close()
+{
+    $this->conn->close();
+}
 }
 
 ?>
